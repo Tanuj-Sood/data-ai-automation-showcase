@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+clean.csv
+quality-report.json
+.DS_Store
