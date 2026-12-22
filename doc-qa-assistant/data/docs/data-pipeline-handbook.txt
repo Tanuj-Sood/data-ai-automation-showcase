@@ -1,0 +1,3 @@
+Data Pipeline Handbook (synthetic sample document).
+
+Every production ETL pipeline must validate row counts between source and target before publishing. Failed records go to a quarantine table with the failure reason, never silently dropped. Pipelines are scheduled with Airflow and must be idempotent, so rerunning a day produces the same result. Schema changes require a versioned migration and a backfill plan approved by the data owner.

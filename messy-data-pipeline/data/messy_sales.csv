@@ -1,0 +1,13 @@
+order_id,customer,email,order_date,amount,status
+ORD-001,  aarav sharma ,AARAV@Example.com,2026-01-05,"₹1,250.50",Delivered
+ORD-002,Priya Nair,priya@example.com,06/01/2026,"₹2,499",delivered
+ORD-003,Rohan Mehta,rohan@example.com,07-01-2026,$99.00,Shipped
+ORD-002,Priya Nair,priya@example.com,06/01/2026,"₹2,499",delivered
+ORD-004,,ghost@example.com,2026-01-08,750,delivered
+ORD-005,Sara Khan,not-an-email,2026-01-09,1200,delivered
+ORD-006,Vikram Rao,vikram@example.com,32/13/2026,900,delivered
+ORD-007,Neha Gupta,neha@example.com,10 Jan 2026,"(500.00)",refunded
+ORD-008,Kabir Singh,kabir@example.com,2026-01-11,,delivered
+ORD-009,Ananya Iyer,ananya@example.com,01/12/2026,"₹3,000.75",DELIVERED
+ORD-010,Dev Patel,dev@example.com,2026-01-13,abc,delivered
+ORD-011,Mira Joshi,mira@example.com,2026-01-14,"₹1,100",pending

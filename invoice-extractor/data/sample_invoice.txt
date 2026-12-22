@@ -1,0 +1,13 @@
+Nimbus Cloud Services Pvt Ltd
+Invoice No: INV-2026-0042
+Invoice Date: 2026-01-15
+Due Date: 2026-01-30
+Billed To: Example Retail Co
+
+Cloud hosting (January) 2 x 1,500.00 = 3,000.00
+Data pipeline support 4 x 750.00 = 3,000.00
+Storage add-on 1 x 499.00 = 499.00
+
+Subtotal: ₹6,499.00
+GST (18%): ₹1,169.82
+Total Due: ₹7,668.82
